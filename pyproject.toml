@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentlog"
+version = "0.1.0"
+description = "Tamper-evident, verifiable audit log for AI agent actions using RFC 9162 Merkle trees (inclusion + consistency proofs)."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+keywords = ["ai-agents", "audit-log", "merkle-tree", "transparency-log", "rfc9162", "ai-governance"]
+
+[project.scripts]
+agentlog = "agentlog.cli:main"
