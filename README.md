@@ -72,3 +72,9 @@ agentlog detects any modification of history **after a tree head has left the wr
 ## License
 
 MIT
+
+## Tests
+
+```bash
+python3 -m unittest discover -s tests
+```
