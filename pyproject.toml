@@ -13,3 +13,6 @@ keywords = ["ai-agents", "audit-log", "merkle-tree", "transparency-log", "rfc916
 
 [project.scripts]
 agentlog = "agentlog.cli:main"
+
+[tool.setuptools.package-data]
+agentlog = ["py.typed"]
